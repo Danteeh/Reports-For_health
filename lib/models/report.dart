@@ -522,7 +522,7 @@ class Report {
 class RepresentanteConfig {
   static const String nombre = 'ANDRES CHAVEZ';
   static const String celular = 'CEL. 3177663545';
-  static const String ip = 'COPNIA. 091030-9585CND';
+  static const String ip = 'COPNIA. 091030-0639585';
   static const String regInvima = 'REG. INVIMA RH-202007-00088';
 
   /// Ruta del PNG de la firma del representante. Si el archivo no existe,

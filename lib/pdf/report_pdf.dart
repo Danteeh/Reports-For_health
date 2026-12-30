@@ -676,7 +676,7 @@ class ReportPdf {
           child: pw.Column(
             crossAxisAlignment: pw.CrossAxisAlignment.start,
             children: [
-              pw.Text('REPRESENTANTE MS MAINTENANCE SERVICE:',
+              pw.Text('REPRESENTANTE J&H EQUIPOS BIOMEDICOS SAS',
                   style: pw.TextStyle(
                       fontWeight: pw.FontWeight.bold, fontSize: 9)),
               pw.SizedBox(height: 6),
